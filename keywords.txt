@@ -1,0 +1,9 @@
+TeleJSON	KEYWORD1
+TeleConfig	KEYWORD1
+BodyMode	KEYWORD1
+EventLevel	KEYWORD1
+publish	KEYWORD2
+publishTelemetry	KEYWORD2
+publishEvent	KEYWORD2
+everyMs	KEYWORD2
+loop	KEYWORD2
