@@ -40,7 +40,7 @@ platform = espressif32
 board = esp32dev
 framework = arduino
 lib_deps =
-    <namespace-do-publicador>/TeleJSON@^0.1.0
+    https://github.com/ocauandev/TelJSON.git/TeleJSON@^0.1.0
 ```
 
 
